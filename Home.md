@@ -1,1 +1,1 @@
-Welcome to the HelloCookieYa wiki!
+음성인식 유튜브 영상 조절 앱 '헬로 쿠키야' 를 개발하면서 기록한 내용들입니다.
